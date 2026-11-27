@@ -1520,7 +1520,7 @@ function renderPainel() {
   const usedEnd = new Set(vols.map(v => v.end)).size;
   const totalEnd = Object.values(LAYOUT).reduce((a,b)=>a+b,0);
   const skus = new Set(vols.map(v => v.sku)).size;
-  const totalVol = vols.reduce((s,v) => s + (v.qtd||0), 0);
+  const totalVol = vols.length;
   const today = new Date().toLocaleDateString('pt-BR');
   const hoje = hist.filter(h => h.data.startsWith(today)).length;
 
