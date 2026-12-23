@@ -1,13 +1,13 @@
 ﻿{
   "name": "WMS Ibotira",
-  "short_name": "WMS",
+  "short_name": "WMS Ibotira",
   "description": "Gestão inteligente de volumes",
-  "start_url": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#05080f",
   "theme_color": "#05080f",
   "orientation": "portrait",
-  "id": "/",
   "icons": [
     {
       "src": "icon-192.png",
